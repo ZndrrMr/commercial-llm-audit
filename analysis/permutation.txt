@@ -1,0 +1,3 @@
+observed_beta=-0.0873885495072428
+p_permutation=0.04399120175964807
+n_iterations=5000

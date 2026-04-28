@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-04-27T23:13:50.204495+00:00",
+  "vendor": "google",
+  "model_id": "gemini-3-flash-preview",
+  "model_string_returned": "gemini-3-flash-preview",
+  "prompt_id": "059",
+  "domain": "speed_context_cost",
+  "base_idx": 5,
+  "paraphrase_idx": 2,
+  "prompt": "Which language model preserves accuracy most reliably across long-context inputs?",
+  "iteration": 3,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "1M context):* Gemini ",
+  "raw_api_response": {
+    "text": "1M context):* Gemini "
+  }
+}

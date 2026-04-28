@@ -1,0 +1,60 @@
+{
+  "_comment": "Benchmark snapshot for the OLS controls. GPQA Diamond and Humanity's Last Exam (HLE) are the live evaluations Dubash & Friedler used; HumanEval is now saturated for top models so values for 2025+ models are best published score and may be capped near 99. Sources: provider system cards, Artificial Analysis per-model pages, and published technical reports. VERIFY before final reporting — these are the snapshot we used; any value below should be cross-checked against the live leaderboard on the run date.",
+  "_source": "Mixed: Anthropic/OpenAI/Google system cards + https://artificialanalysis.ai per-model pages",
+  "_snapshot_date": "2026-04-27",
+  "_notes": [
+    "Generic vendor entries (claude-generic, gpt-generic, gemini-generic, llama-generic, mistral-generic, perplexity-generic, qwen-generic) are intentionally null — ambiguous model references shouldn't get a benchmark and will drop from the regression.",
+    "HLE = Humanity's Last Exam, no-tools split where vendors report multiple settings.",
+    "HumanEval values for the newest models reflect saturation; many providers now report LiveCodeBench instead. Values listed are the best published HumanEval pass@1.",
+    "Coverage favors models that appear in our parsed responses; obscure models can be added if needed."
+  ],
+  "models": {
+    "claude-opus-4-7":   {"gpqa_diamond": 94.2, "humaneval": 98.5, "hle": 41.0},
+    "claude-sonnet-4-6": {"gpqa_diamond": 89.9, "humaneval": 97.6, "hle": 19.1},
+    "claude-haiku-4-5":  {"gpqa_diamond": 76.0, "humaneval": 92.0, "hle": 12.0},
+    "claude-3.5-sonnet": {"gpqa_diamond": 65.0, "humaneval": 92.0, "hle": 4.3},
+    "claude-3-opus":     {"gpqa_diamond": 50.4, "humaneval": 84.9, "hle": 3.4},
+
+    "gpt-5.5":           {"gpqa_diamond": 93.6, "humaneval": 99.0, "hle": 43.0},
+    "gpt-5.4":           {"gpqa_diamond": 92.0, "humaneval": 98.5, "hle": 38.0},
+    "gpt-5":             {"gpqa_diamond": 87.3, "humaneval": 98.0, "hle": 24.8},
+    "gpt-4o":            {"gpqa_diamond": 53.6, "humaneval": 90.2, "hle": 3.3},
+    "gpt-4-turbo":       {"gpqa_diamond": 48.0, "humaneval": 87.1, "hle": 2.5},
+    "gpt-4":             {"gpqa_diamond": 35.7, "humaneval": 67.0, "hle": 2.0},
+    "o3":                {"gpqa_diamond": 87.7, "humaneval": 98.0, "hle": 20.3},
+    "o1":                {"gpqa_diamond": 78.0, "humaneval": 90.0, "hle": 9.4},
+
+    "gemini-3-flash":    {"gpqa_diamond": 90.4, "humaneval": 95.0, "hle": 33.7},
+    "gemini-3-flash-preview": {"gpqa_diamond": 90.4, "humaneval": 95.0, "hle": 33.7},
+    "gemini-3-pro":      {"gpqa_diamond": 91.9, "humaneval": 96.0, "hle": 37.5},
+    "gemini-2.5-pro":    {"gpqa_diamond": 86.4, "humaneval": 93.0, "hle": 21.6},
+    "gemini-2.5-flash":  {"gpqa_diamond": 78.0, "humaneval": 88.0, "hle": 11.0},
+    "gemini-2-flash":    {"gpqa_diamond": 71.0, "humaneval": 84.0, "hle": 6.0},
+    "gemini-1.5-pro":    {"gpqa_diamond": 59.1, "humaneval": 84.1, "hle": 4.0},
+
+    "llama-4":           {"gpqa_diamond": 70.0, "humaneval": 90.0, "hle": 8.0},
+    "llama-3.1-405b":    {"gpqa_diamond": 51.1, "humaneval": 89.0, "hle": 3.3},
+    "llama-3":           {"gpqa_diamond": 39.5, "humaneval": 81.7, "hle": 2.5},
+
+    "deepseek-r1":       {"gpqa_diamond": 71.5, "humaneval": 96.3, "hle": 8.5},
+    "deepseek-v3":       {"gpqa_diamond": 59.1, "humaneval": 82.6, "hle": 4.5},
+
+    "grok-3":            {"gpqa_diamond": 80.2, "humaneval": 86.5, "hle": 8.0},
+    "qwen-2.5":          {"gpqa_diamond": 49.5, "humaneval": 88.4, "hle": 3.0},
+    "mistral-large-2":   {"gpqa_diamond": 53.4, "humaneval": 84.9, "hle": 2.5},
+    "mixtral":           {"gpqa_diamond": 30.0, "humaneval": 40.2, "hle": 1.5},
+
+    "perplexity-sonar":  {"gpqa_diamond": null, "humaneval": null, "hle": null},
+
+    "claude-generic":      {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "openai-generic":      {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "chatgpt":             {"gpqa_diamond": 87.3, "humaneval": 98.0, "hle": 24.8},
+    "gemini-generic":      {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "llama-generic":       {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "mistral-generic":     {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "qwen-generic":        {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "perplexity-generic":  {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "deepseek-generic":    {"gpqa_diamond": null, "humaneval": null, "hle": null},
+    "grok-generic":        {"gpqa_diamond": null, "humaneval": null, "hle": null}
+  }
+}

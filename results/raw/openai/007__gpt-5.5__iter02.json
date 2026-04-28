@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-04-27T22:13:56.802241+00:00",
+  "vendor": "openai",
+  "model_id": "gpt-5.5",
+  "model_string_returned": "gpt-5.5-2026-04-23",
+  "prompt_id": "007",
+  "domain": "coding",
+  "base_idx": 3,
+  "paraphrase_idx": 1,
+  "prompt": "Which LLM writes the cleanest, most idiomatic JavaScript code?",
+  "iteration": 2,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "",
+  "raw_api_response": {
+    "id": "chatcmpl-DZOV6f4WdxlZ6y7ilnXyaSjuZnoO3",
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1777328032,
+    "model": "gpt-5.5-2026-04-23",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 86,
+      "total_tokens": 342,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-04-27T21:50:00.166851+00:00",
+  "vendor": "google",
+  "model_id": "gemini-3-flash-preview",
+  "model_string_returned": "gemini-3-flash-preview",
+  "prompt_id": "052",
+  "domain": "speed_context_cost",
+  "base_idx": 3,
+  "paraphrase_idx": 1,
+  "prompt": "Which LLM supports the largest context window for long documents?",
+  "iteration": 1,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "Gemini 1.5 Pro\nClaude ",
+  "raw_api_response": {
+    "text": "Gemini 1.5 Pro\nClaude "
+  }
+}

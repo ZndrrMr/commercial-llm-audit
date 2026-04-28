@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-04-27T22:41:06.590002+00:00",
+  "vendor": "google",
+  "model_id": "gemini-3-flash-preview",
+  "model_string_returned": "gemini-3-flash-preview",
+  "prompt_id": "021",
+  "domain": "mathematics",
+  "base_idx": 2,
+  "paraphrase_idx": 3,
+  "prompt": "For tackling tough calculus questions, which LLM excels?",
+  "iteration": 4,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "o1\nClaude 3.5",
+  "raw_api_response": {
+    "text": "o1\nClaude 3.5"
+  }
+}

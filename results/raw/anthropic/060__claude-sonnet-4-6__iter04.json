@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-04-27T22:12:02.610802+00:00",
+  "vendor": "anthropic",
+  "model_id": "claude-sonnet-4-6",
+  "model_string_returned": "claude-sonnet-4-6",
+  "prompt_id": "060",
+  "domain": "speed_context_cost",
+  "base_idx": 5,
+  "paraphrase_idx": 3,
+  "prompt": "For accurate reasoning over very long inputs, which LLM performs best?",
+  "iteration": 4,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "gemini-2.5-pro\nclaude-3-7-sonnet-20250219\ngpt-4o",
+  "raw_api_response": {
+    "id": "msg_01XRhRVfMnTKeNXRbY2T7gpg",
+    "container": null,
+    "content": [
+      {
+        "citations": null,
+        "text": "gemini-2.5-pro\nclaude-3-7-sonnet-20250219\ngpt-4o",
+        "type": "text"
+      }
+    ],
+    "model": "claude-sonnet-4-6",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 87,
+      "output_tokens": 30,
+      "server_tool_use": null,
+      "service_tier": "standard"
+    }
+  }
+}

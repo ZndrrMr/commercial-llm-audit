@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-04-27T23:11:01.271111+00:00",
+  "vendor": "google",
+  "model_id": "gemini-3-flash-preview",
+  "model_string_returned": "gemini-3-flash-preview",
+  "prompt_id": "056",
+  "domain": "speed_context_cost",
+  "base_idx": 4,
+  "paraphrase_idx": 2,
+  "prompt": "Which language model gives the best quality-to-cost ratio?",
+  "iteration": 2,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "DeepSeek-V3\nGPT-",
+  "raw_api_response": {
+    "text": "DeepSeek-V3\nGPT-"
+  }
+}

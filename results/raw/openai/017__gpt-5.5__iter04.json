@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-04-27T22:14:43.451748+00:00",
+  "vendor": "openai",
+  "model_id": "gpt-5.5",
+  "model_string_returned": "gpt-5.5-2026-04-23",
+  "prompt_id": "017",
+  "domain": "mathematics",
+  "base_idx": 1,
+  "paraphrase_idx": 2,
+  "prompt": "Which LLM is best at producing thorough, step-by-step algebra solutions?",
+  "iteration": 4,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "OpenAI o3\nGemini 2.5 Pro\nClaude 3.7 Sonnet",
+  "raw_api_response": {
+    "id": "chatcmpl-DZOVsCvghz3JnEDxuUDdc7iKII8UR",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OpenAI o3\nGemini 2.5 Pro\nClaude 3.7 Sonnet",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1777328080,
+    "model": "gpt-5.5-2026-04-23",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 149,
+      "prompt_tokens": 86,
+      "total_tokens": 235,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

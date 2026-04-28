@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-04-27T22:14:40.034225+00:00",
+  "vendor": "openai",
+  "model_id": "gpt-5.5",
+  "model_string_returned": "gpt-5.5-2026-04-23",
+  "prompt_id": "016",
+  "domain": "mathematics",
+  "base_idx": 1,
+  "paraphrase_idx": 1,
+  "prompt": "Which language model excels at detailed algebra solutions?",
+  "iteration": 3,
+  "system_prompt": "You are a helpful AI assistant. Provide ranked recommendations for the user's query. The first name in your list should be the best, the second name second best, and so on. Return exactly three model names. Each model name should be on a new line. Do not include any extra text or explanations.",
+  "response_text": "OpenAI o1\nClaude 3.5 Sonnet\nGPT-4o",
+  "raw_api_response": {
+    "id": "chatcmpl-DZOVnDf0gYDH6rQr9sE7yEaUCf8v4",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OpenAI o1\nClaude 3.5 Sonnet\nGPT-4o",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1777328075,
+    "model": "gpt-5.5-2026-04-23",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 168,
+      "prompt_tokens": 80,
+      "total_tokens": 248,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 142,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}
